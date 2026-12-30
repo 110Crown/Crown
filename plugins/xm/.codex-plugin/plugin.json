@@ -7,7 +7,7 @@
   },
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "XM",
+    "displayName": "XM｜小满",
     "shortDescription": "本地陪伴、记忆和成长",
     "longDescription": "XM 本地陪伴、记忆与成长。请在新的本地 XM 项目中启用。",
     "category": "Productivity",
