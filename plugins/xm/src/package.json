@@ -1,0 +1,95 @@
+{
+  "name": "@ssamurias/dsh-fish",
+  "version": "1.4.3",
+  "description": "养一条会自己长大的鱼：没有人格设置，通过事件流长大。她可以自己刷 B 站、会写日记给你看，四个阶段完成后才会开始有立场。状态库在 ~/.dsh-fish，不能删除记录。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./adapters": "./lib/adapters.js",
+    "./client": "./lib/client.js",
+    "./memory": "./lib/memory-contract.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "lib",
+    "!lib/client/",
+    "!lib/memorymap-page.html",
+    "media",
+    "cordis.patch.yml",
+    "README.md",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "docs",
+    "scripts",
+    "!scripts/build-client.mjs",
+    "!scripts/build-map-html.mjs",
+    "!scripts/sync-pressure-formulas.mjs",
+    "!scripts/check-host.mjs",
+    "!scripts/check-host-runtime.mjs",
+    "tools",
+    "!tools/recall-live-cases.json"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "build:client": "node scripts/build-client.mjs",
+    "build:map": "node scripts/build-map-html.mjs",
+    "webui:serve": "node scripts/serve-webui.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    },
+    "compatibility": {
+      "dsh": ">=0.2.0-rc.1 <0.4.0",
+      "dshReleases": {
+        "0.2.0-rc.1": "unknown",
+        "0.2.0-rc.2": "unknown",
+        "0.2.1-rc.1": "unknown",
+        "0.2.1-rc.2": "compatible",
+        "0.2.1-rc.3": "compatible",
+        "0.2.1-rc.4": "unknown",
+        "0.2.1-rc.5": "unknown",
+        "0.2.2-alpha.2": "unknown",
+        "0.2.2-rc.1": "unknown",
+        "0.2.3-alpha.4": "unknown",
+        "0.3.0-alpha.1": "unknown",
+        "0.3.0-rc.1": "unknown"
+      },
+      "profiles": [
+        "desktop",
+        "web"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent",
+    "pet"
+  ],
+  "author": "ssamurias",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mochi-fish/dsh-fish.git"
+  },
+  "homepage": "https://github.com/mochi-fish/dsh-fish#readme",
+  "bugs": {
+    "url": "https://github.com/mochi-fish/dsh-fish/issues"
+  },
+  "engines": {
+    "node": ">=20.11",
+    "dsh": ">=0.2.0-rc.1 <0.4.0"
+  },
+  "dependencies": {},
+  "peerDependencies": {},
+  "devDependencies": {}
+}

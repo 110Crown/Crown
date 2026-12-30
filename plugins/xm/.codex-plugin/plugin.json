@@ -1,0 +1,19 @@
+{
+  "name": "xm",
+  "version": "0.1.0",
+  "description": "XM 本地观测台与设置兼容性预览。仅使用独立测试档案。",
+  "author": {
+    "name": "XM"
+  },
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "XM",
+    "shortDescription": "本地观测台与设置 · 独立预览",
+    "longDescription": "在独立聊天中打开 XM，查看原版观测台并验证本地设置保存。不连接现有档案。",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "打开 XM 观测台"
+    ],
+    "brandColor": "#14796F"
+  }
+}

@@ -1,0 +1,9 @@
+.env*
+*.log
+*.sqlite*
+*.jsonl
+node_modules/
+Preview-1/
+XiaomanData/
+owner.json
+xm-thread
